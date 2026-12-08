@@ -190,6 +190,17 @@ Pick **North America**, **Europe** or **Asia** in the region menu. AmongShield s
 
 ---
 
+## 🔎 Playing on official servers? Try AmongShield Client <sup>NEW</sup>
+
+**[AmongShield Client](https://github.com/AmongShieldServer/AmongShield-Client)** is our free, open-source anti-cheat
+**mod** for PC (BepInEx). It warns you, privately, when someone in your lobby speed-hacks, teleports, vents as a
+crewmate, fakes tasks or runs a known cheat menu. It works on **any** server, whether you host or not, and as host
+it also gives you custom vision in 0.05 steps. Detection only: it never changes what other players see.
+
+The server needs no mod; the client is an optional extra for games outside AmongShield.
+
+---
+
 ## ❓ FAQ
 
 **Does it work against MalumMenu, Sicko Menu and other cheat menus?**
