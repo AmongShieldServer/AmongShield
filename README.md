@@ -218,7 +218,7 @@ What any Among Us server sees: your in-game name, your platform (PC, phone, etc.
 Ranked play is optional. If you link a Discord account with `/link`, the server keeps your Discord ID and display name together with your game stats (wins, losses, kills, tasks, recent games), and recognises your game account by a scrambled (salted and hashed) version of its ID, never the ID itself. If you never link, none of that is stored. Type `/unlink` in a lobby to stop your games from counting.
 
 **Is there ranked play?**
-Yes. Join the [AmongShield Discord](https://discord.gg/Pu7DgNVmG9), type `/link` there and enter the code in any lobby chat. Games in public lobbies with 10 or more players and host rotation on then count toward your rating and rank (Bronze to Diamond), in three-month seasons. The Discord also lists open lobbies live.
+Yes. The AmongShield Discord is invite-only: ask a moderator for a one-time invite link. Once you are in, type `/link` there and enter the code in any lobby chat. Games in public lobbies with 10 or more players and host rotation on then count toward your rating and rank (Bronze to Diamond), in three-month seasons. The Discord also lists open lobbies live.
 
 **Who runs this?**
 It's a small community project, run for free. No ads, no payments, no data selling.
